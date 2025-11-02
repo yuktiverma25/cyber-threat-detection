@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yukti Verma — Cyber Threat Detection</title>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- Fonts (system fallback) -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-grid">
+      <div class="intro">
+        <h1>Yukti Verma</h1>
+        <p class="title">Cyber Threat Detection &amp; Ethical Hacking Learner</p>
+        <p class="about">I’m passionate about exploring cybersecurity concepts, detecting potential threats, and building secure systems. I enjoy learning ethical hacking and network defense techniques.</p>
+
+        <div class="skills">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span>
+        </div>
+
+        <div class="contacts">
+          <a href="mailto:vyukti3@gmail.com" title="Email">vyukti3@gmail.com</a>
+          <a href="https://github.com/yuktiverma25" target="_blank" rel="noopener" title="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/in/yukti-verma-b096b9351" target="_blank" rel="noopener" title="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="card stats-card">
+        <div class="stats-top">
+          <div>
+            <p class="stat-label">Threats Detected</p>
+            <p id="total-threats" class="stat-value">0</p>
+          </div>
+          <div>
+            <p class="stat-label">Suspicious IPs</p>
+            <p id="unique-ips" class="stat-value">0</p>
+          </div>
+          <div>
+            <p class="stat-label">Active Alerts</p>
+            <p id="active-alerts" class="stat-value">0</p>
+          </div>
+        </div>
+        <div class="status-glow">
+          <span class="glow-dot"></span><small>Live simulation</small>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="dashboard card">
+      <h2>Threat Activity</h2>
+      <canvas id="threatChart" height="160"></canvas>
+
+      <div class="chart-legend">
+        <div><span class="legend-box legend-PS"></span> Port Scan</div>
+        <div><span class="legend-box legend-FL"></span> Failed Login</div>
+        <div><span class="legend-box legend-BF"></span> Brute Force</div>
+        <div><span class="legend-box legend-DE"></span> Data Exfiltration</div>
+      </div>
+
+      <div class="log-panel">
+        <h3>Live Logs</h3>
+        <div id="logList" class="log-list"></div>
+      </div>
+    </section>
+
+    <aside class="card details">
+      <h3>Anomalies & Insights</h3>
+      <ul id="insights">
+        <li>No anomalies yet — simulation starting...</li>
+      </ul>
+
+      <h3 style="margin-top:1rem">Project Summary</h3>
+      <p>This single-page portfolio demonstrates a simulated cyber threat detection system: a streaming log viewer, animated charts showing attack trends, and automated anomaly highlighting. Built for demonstration and placement interviews.</p>
+
+      <h3 style="margin-top:1rem">How it works</h3>
+      <ol>
+        <li>Simulated threat events are read from <code>threats.json</code> (or embedded fallback).</li>
+        <li>Events stream into the dashboard, updating charts and alert counts in real time.</li>
+        <li>Simple heuristics flag repeated attempts, unusual severity, and suspicious IPs.</li>
+      </ol>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Made by <strong>Yukti Verma</strong> — Cyber Threat Detection Demo • GitHub-ready</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
